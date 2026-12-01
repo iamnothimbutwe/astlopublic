@@ -21,7 +21,7 @@ The Core engine remains less than 100KB
 
 # General-previous builds and features.
 - the astlo v13 in the dist folder/directory may contain errors and bugs that the current unrealeased version is free from.
-- working on a version v15.0 for release. it includes stars from the Gaia_ESA catalogue,some stellar kinematics, and a **growing** module for a deep dive into the general Physics.
+- working on a version v15.0 for release. it includes stars from the Gaia_ESA catalogue, The Hipparcos and Tycho catalogs, some stellar kinematics, and a **growing** module for a deep dive into the general Physics.
 - Note that astlo has a helper astlohorizons that adds a layer of accuracy from NASA-JPL data.
 - Nots that astlo has its own custome Solar System ephemeris. It shoild not be used for real mission planning. Although in the future after the addition of all the pertubations after gravity, astlo can be used in real space mission planning. 🍀
 - fixed the labels that were not updating correclty. Example the respective day label in command rtime with rk4 and days options.
